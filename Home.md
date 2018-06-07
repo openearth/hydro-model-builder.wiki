@@ -1,7 +1,10 @@
 Welcome to the hydro-model-builder wiki!
 
 ```
-model-builder --model=WFlow --region=region.json --options=wflow_options.json
+model-builder generate-model --model=wflow--region=region.json --options=wflow_options.json --output=<dir>
+
+model-builder upload-?? ...
+
 
 * Define schema or at least specification and error-checking?
 
