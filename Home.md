@@ -10,8 +10,6 @@ model-builder generate-model --model=fm-1d --region=region.json --options=fm_1d_
 model-builder upload-?? ...
 
 
-* Define schema or at least specification and error-checking?
-
 wflow_options.json
   <parameters>
     <time step>
