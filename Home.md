@@ -1,6 +1,6 @@
 Welcome to the hydro-model-builder wiki!
 
-
+```
 model-builder --model=WFlow --region=region.json --options=wflow_options.json
 
 wflow_options.json
@@ -34,5 +34,4 @@ WFlowModelGenerator : ModelGenerator
   
 ModflowModelGenerator : ModelGenerator
   ... implement
-
-  
+```
