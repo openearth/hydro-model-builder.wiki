@@ -3,25 +3,32 @@ Welcome to the hydro-model-builder wiki!
 ```
 model-builder --model=WFlow --region=region.json --options=wflow_options.json
 
+* Define schema or at least specification and error-checking?
+
 wflow_options.json
   <parameters>
     <time step>
     ...
   <geometry>
     ... mesh, topology, etc.
+    ... boundaries
   <static>
     DEM 30m resampling=bilinear
     HAND ...
     ...
   <initial conditions>
+    ...
+  <boundary conditions>
+    ...
+  <model specific types>
+    ...
   
+OptionsParser
+   ... parses model generator options
 
 ModelBuilder
     ... call specific generator(s)
     
-
-
-
 (abstract) ModelGenerator
   def generate(region, options)
   
@@ -30,7 +37,7 @@ ModelBuilder
   
 
 WFlowModelGenerator : ModelGenerator
-  ... impledment
+  ... implement
   
 ModflowModelGenerator : ModelGenerator
   ... implement
