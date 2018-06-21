@@ -3,9 +3,9 @@
 ## Command line interface mockup
 ```
 model-builder generate-model --help
-model-builder generate-model --template=wflow --region=region.json --options=wflow_options.json --output=<dir>
-model-builder generate-model --template=imod --region=region.json --options=imod_options.json --output=<dir>
-model-builder generate-model --template=fm-1d --region=region.json --options=fm_1d_options.json --output=<dir>
+model-builder generate-model --template=wflow --options=wflow_options.json --output=<dir>
+model-builder generate-model --template=imod --options=imod_options.json --output=<dir>
+model-builder generate-model --template=fm-1d --options=fm_1d_options.json --output=<dir>
 model-builder upload-?? ...
 ```
 
