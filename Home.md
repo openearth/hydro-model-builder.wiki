@@ -15,29 +15,6 @@ generate-model
     2. unzip model template files into model/output folder
 
 Configure where do we get [rivers|raster|catchments|...], either from hydro engine or opendap, or ...
-
-wflow_options_default.json
-  <input>
-    rivers
-    catchments catchments.json [intersecting | upstream]
-    raster dem dem.tif [resample=bilinear]
-    raster soil-type soils.tif resample=bilinear
-    time-series water-level
-    ...    
-    DEM 30m resampling=bilinear
-    HAND ...
-    ...
-  <parameters>
-    <time step>
-    ...
-  <geometry>
-    <river network, ground-water layers, etc.>
-  <initial conditions>
-    ...
-  <boundary conditions>
-    ...
-  <model specific types>
-    ...
   
 Model folder:
   wflow-123423/
